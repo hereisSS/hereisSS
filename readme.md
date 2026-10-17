@@ -1,10 +1,21 @@
-✨ **嗨，你好！我是来自百度的 HR 🙋‍♂️/🙋‍♀️**
+### `whoami` 👋
 
-🎓 **2024 年毕业于哈尔滨工业大学**，正带着好奇心探索职场与技术的边界。
+**🤖 An HR who speaks AI, thinks in Systems, and builds like a Product Manager.**
 
-🤖 **HR by day, AI Tinkerer by night.** 除了处理 HR 的日常，我更痴迷于用 AI 创造一些酷酷的东西。目前手握 **2 项 AI 相关专利** 💡 致力于用技术驱动流程进化。
+> ⚡ *"Engineers debug silicon-based code. I debug and align carbon-based intelligence."*
 
-🚀 **我的座右铭：** “既然可以用 AI 搞定，为什么要手动操作？”
-谁说 HR 不能玩转硬核 AI？我正在打破这种偏见！
+---
 
-📫 **很高兴认识你，欢迎找我交流、互 Follow 呀～**
+### `// FOCUS` 🎯
+
+* 🧠 **Decoding Humans** — Unpacking next-gen workplace mindsets and the growth algorithms of high-density talent.
+* 🚀 **Architecting Enablement** — Designing immersive learning experiences (LXD) and gamified growth systems for the AI era.
+* 🪄 **Automating Workflows** — Arming traditional people operations with LLMs, multimodal AIGC, and people analytics.
+
+---
+
+### `// THESIS` 💡
+
+1. 📦 **Productize Everything** — Treat talent programs as scalable products, and employees as core users.
+2. 📊 **Data-Informed, Human-Centric** — Measure impact with hard metrics; design experiences with deep empathy.
+3. 🎨 **Aesthetics is Leverage** — From curriculum architecture to visual narratives, clarity and taste are the ultimate moat.
